@@ -16,9 +16,7 @@
 ## 🧑‍💻 About Me
 
 I build **websites, web apps, mobile games, and AI-powered tools** — and I love shipping real products that people actually use.
-
 - 🌐 I craft fast, modern web experiences with **TypeScript, React, Next.js & Astro**.
-- 🛠️ I run **[Solovi](https://github.com/HadiVahidi20/solovi-platform)** — done-for-you websites + booking systems for UK solo traders & small businesses.
 - 🎮 I make mobile games under **Hadify** with **Kotlin** and **Unity (C#)**.
 - 🤖 I experiment with **Google AI Studio / Gemini** and **computer vision (MediaPipe)** — like a webcam puzzle you play with hand gestures.
 - 📚 Always learning, always building.
