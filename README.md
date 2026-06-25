@@ -6,7 +6,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Based%20in-United%20Kingdom%20🇬🇧-1f6feb?style=flat-square" alt="UK" />
-  <img src="https://komarev.com/ghpvc/?username=HadiVahidi20&style=flat-square&color=1f6feb" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=HadiVahidi20&style=flat-square&color=1f6feb&label=Profile+Views" alt="profile views" />
 </p>
 
 </div>
