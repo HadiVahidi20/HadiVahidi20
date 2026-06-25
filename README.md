@@ -6,6 +6,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Based%20in-United%20Kingdom%20🇬🇧-1f6feb?style=flat-square" alt="UK" />
+  <img src="https://img.shields.io/badge/Cyber%20Security-Level%203-2EA043?style=flat-square&logo=tryhackme&logoColor=white" alt="Cyber Security Level 3" />
   <img src="https://komarev.com/ghpvc/?username=HadiVahidi20&style=flat-square&color=1f6feb&label=Profile+Views" alt="profile views" />
 </p>
 
@@ -18,7 +19,8 @@
 I build **websites, web apps, mobile games, and AI-powered tools** — and I love shipping real products that people actually use.
 - 🌐 I craft fast, modern web experiences with **TypeScript, React, Next.js & Astro**.
 - 🎮 I make mobile games under **Hadify** with **Kotlin** and **Unity (C#)**.
-- 🤖 I experiment with **Google AI Studio / Gemini** and **computer vision (MediaPipe)** — like a webcam puzzle you play with hand gestures.
+- 🤖 I experiment with **Google AI Studio / Gemini**, **agentic workflows with Claude**, and **computer vision (MediaPipe)** — like a webcam puzzle you play with hand gestures.
+- 🛡️ **Cyber Security (Level 3)** — I build with security and privacy in mind.
 - 📚 Always learning, always building.
 
 ---
@@ -47,6 +49,7 @@ I build **websites, web apps, mobile games, and AI-powered tools** — and I lov
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
@@ -55,6 +58,7 @@ I build **websites, web apps, mobile games, and AI-powered tools** — and I lov
 ![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude Agentic](https://img.shields.io/badge/Claude-Agentic-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 
 ---
