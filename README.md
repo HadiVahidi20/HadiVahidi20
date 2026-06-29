@@ -7,6 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/Based%20in-United%20Kingdom%20🇬🇧-1f6feb?style=flat-square" alt="UK" />
   <img src="https://img.shields.io/badge/Cyber%20Security-Level%203-2EA043?style=flat-square&logo=tryhackme&logoColor=white" alt="Cyber Security Level 3" />
+  <img src="https://img.shields.io/badge/🏆%20Rapid%20Riser-2026-f59e0b?style=flat-square" alt="Rapid Riser 2026" />
   <img src="https://komarev.com/ghpvc/?username=HadiVahidi20&style=flat-square&color=1f6feb&label=Profile+Views" alt="profile views" />
 </p>
 
@@ -17,7 +18,8 @@
 ## 🧑‍💻 About Me
 
 I build **websites, web apps, mobile games, and AI-powered tools** — and I love shipping real products that people actually use.
-- 🌐 I craft fast, modern web experiences with **TypeScript, React, Next.js & Astro**.
+- 💼 Web Developer based in the UK, shipping client platforms and sites — recognised with a **Rapid Riser 2026** award.
+- 🌐 I craft fast, modern web experiences with **TypeScript, React, Next.js & Astro**, plus full-stack work with **PHP & MySQL**.
 - 🎮 I make mobile games under **Hadify** with **Kotlin** and **Unity (C#)**.
 - 🤖 I experiment with **Google AI Studio / Gemini**, **agentic workflows with Claude**, and **computer vision (MediaPipe)** — like a webcam puzzle you play with hand gestures.
 - 🛡️ **Cyber Security (Level 3)** — I build with security and privacy in mind.
@@ -68,6 +70,8 @@ I build **websites, web apps, mobile games, and AI-powered tools** — and I lov
 | Project | What it is |
 | :--- | :--- |
 | 🧩 **[AeroPuzzle](https://github.com/HadiVahidi20/AeroPuzzle)** | A jigsaw puzzle you control with **hand gestures** in the browser — real-time hand tracking with MediaPipe + Next.js. |
+| 🏉 **[Broadstreet RFC](https://broadstreetrfc.co.uk)** | Full-stack booking & client-management platform for a rugby club — room & event bookings, physiotherapy, custom admin dashboards, and automated RFU fixture/results sync. |
+| 🍽️ **[The Almanack](https://almanackkenilworth.com)** | Animated React site for a Kenilworth dining venue, backed by a bespoke PHP admin CMS (loyalty, digital gift cards, QR redemption). |
 | 🌐 **[Solovi](https://github.com/HadiVahidi20/solovi-platform)** | Done-for-you websites + booking systems for UK solo traders & small businesses. |
 | 🎓 **[MCR Educational](https://github.com/HadiVahidi20/MCR-Educational)** | Educational platform for an alternative-provision CIC in Greater Manchester. |
 | 🎮 **[Hadify Games](https://github.com/HadiVahidi20/hadify-games-workspace)** | Mobile games built with Kotlin & Unity (2048, NumberPath, Trailer School 3D). |
